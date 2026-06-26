@@ -1,0 +1,164 @@
+{
+  "version": "1.0",
+  "updatedAt": "2026-06-26",
+  "products": {
+    "chaofan": {
+      "id": "chaofan", "catId": "chaofan",
+      "title": "(试味)炒饭料 300g*1袋", "price": "19.9", "origPrice": "25.0",
+      "name": "(试味)炒饭料 300g*1袋",
+      "desc": "即开即用 增香提味 出品稳定",
+      "slogan": "一料成菜 鲜香浓郁 门店同款",
+      "buyers": 236,
+      "badges": ["一料多用", "口口正品", "出品稳定"],
+      "imageUrl": "/images/products/chaofan.webp",
+      "galleryImages": [
+        "/images/products/chaofan.webp",
+        "/images/products/scene/chaofan_scene.webp",
+        "/images/products/detail/chaofan_detail.webp"
+      ],
+      "spec": "300g*1袋", "stock": 999
+    },
+    "yuhuoguo": {
+      "id": "yuhuoguo", "catId": "yuhuoguo",
+      "title": "(试味)鱼火锅底料 300g*1袋", "price": "22.9", "origPrice": "28.0",
+      "name": "(试味)鱼火锅底料 300g*1袋",
+      "desc": "一酱成鱼 鲜香浓郁 门店同款",
+      "slogan": "一酱成鱼 鲜香浓郁 门店同款",
+      "buyers": 97,
+      "badges": ["鲜香浓郁", "一料多用", "门店同款"],
+      "imageUrl": "/images/products/yuhuoguo.webp",
+      "galleryImages": [
+        "/images/products/yuhuoguo.webp",
+        "/images/products/scene/yuhuoguo_scene.webp",
+        "/images/products/detail/yuhuoguo_detail.webp"
+      ],
+      "spec": "300g*1袋", "stock": 999
+    },
+    "tangcai": {
+      "id": "tangcai", "catId": "tangcai",
+      "title": "(试味)烫菜调料 300g*1袋", "price": "18.9", "origPrice": "24.0",
+      "name": "(试味)烫菜调料 300g*1袋",
+      "desc": "一料烫百菜 鲜香麻辣 商用家用",
+      "slogan": "一料烫百菜 鲜香麻辣 商用家用",
+      "buyers": 108,
+      "badges": ["鲜香麻辣", "商用家用"],
+      "imageUrl": "/images/products/tangcai.webp",
+      "galleryImages": [
+        "/images/products/tangcai.webp",
+        "/images/products/scene/tangcai_scene.webp",
+        "/images/products/detail/tangcai_detail.webp"
+      ],
+      "spec": "300g*1袋", "stock": 999
+    },
+    "mala": {
+      "id": "mala", "catId": "mala",
+      "title": "(试味)麻辣香锅底料 400g*1袋", "price": "29.9", "origPrice": "38.0",
+      "name": "(试味)麻辣香锅底料 400g*1袋",
+      "desc": "麻辣鲜香 万能百搭 一料多菜",
+      "slogan": "麻辣鲜香 万能百搭 一料多菜",
+      "buyers": 142,
+      "badges": ["麻辣鲜香", "万能百搭", "一料多菜"],
+      "imageUrl": "/images/products/mala.webp",
+      "galleryImages": [
+        "/images/products/mala.webp",
+        "/images/products/scene/mala_scene.webp",
+        "/images/products/detail/mala_detail.webp"
+      ],
+      "spec": "400g*1袋", "stock": 999
+    },
+    "huoguo": {
+      "id": "huoguo", "catId": "huoguo",
+      "title": "(试味)牛油火锅底料 400g*1袋", "price": "24.9", "origPrice": "32.0",
+      "name": "(试味)牛油火锅底料 400g*1袋",
+      "desc": "牛油醇厚 地道川渝 久煮不苦",
+      "slogan": "牛油醇厚 地道川渝 久煮不苦",
+      "buyers": 124,
+      "badges": ["麻辣鲜香", "久煮不苦", "牛油醇厚"],
+      "imageUrl": "/images/products/huoguo.webp",
+      "galleryImages": [
+        "/images/products/huoguo.webp",
+        "/images/products/scene/huoguo_scene.webp",
+        "/images/products/detail/huoguo_detail.webp"
+      ],
+      "spec": "400g*1袋", "stock": 999
+    },
+    "kaoyu": {
+      "id": "kaoyu", "catId": "kaoyu",
+      "title": "(试味)烤鱼酱料 200g*1袋", "price": "25.9", "origPrice": "32.0",
+      "name": "(试味)烤鱼酱料 200g*1袋",
+      "desc": "一酱成菜 川香浓郁 门店同款",
+      "slogan": "一酱成菜 川香浓郁 门店同款",
+      "buyers": 67,
+      "badges": ["香辣浓郁", "烤鱼专用"],
+      "imageUrl": "/images/products/kaoyu.webp",
+      "galleryImages": [
+        "/images/products/kaoyu.webp",
+        "/images/products/scene/kaoyu_scene.webp",
+        "/images/products/detail/kaoyu_detail.webp"
+      ],
+      "spec": "200g*1袋", "stock": 999
+    },
+    "liangban": {
+      "id": "liangban", "catId": "liangban",
+      "title": "(试味)凉拌调料 300g*1袋", "price": "15.9", "origPrice": "20.0",
+      "name": "(试味)凉拌调料 300g*1袋",
+      "desc": "香辣开胃 蘸拌两用 夏日必备",
+      "buyers": 158,
+      "badges": ["香辣开胃", "蘸拌两用", "夏日必备"],
+      "imageUrl": "/images/products/liangban.webp",
+      "galleryImages": [
+        "/images/products/liangban.webp",
+        "/images/products/scene/liangban_scene.webp",
+        "/images/products/detail/liangban_detail.webp"
+      ],
+      "spec": "300g*1袋", "stock": 999
+    },
+    "shaoke": {
+      "id": "shaoke", "catId": "shaoke",
+      "title": "(试味)烧烤撒料 200g*1袋", "price": "12.9", "origPrice": "16.0",
+      "name": "(试味)烧烤撒料 200g*1袋",
+      "desc": "烧烤灵魂 孜然香浓 撒蘸双用",
+      "buyers": 291,
+      "badges": ["孜然香浓", "增香提味", "撒蘸双用"],
+      "imageUrl": "/images/products/shaoke.webp",
+      "galleryImages": [
+        "/images/products/shaoke.webp",
+        "/images/products/scene/shaoke_scene.webp",
+        "/images/products/detail/shaoke_detail.webp"
+      ],
+      "spec": "200g*1袋", "stock": 999
+    },
+    "huiwei": {
+      "id": "huiwei", "catId": "huiwei",
+      "title": "(试味)回味粉 50g*1袋", "price": "9.9", "origPrice": "13.0",
+      "name": "(试味)回味粉 50g*1袋",
+      "desc": "画龙点睛 提鲜回甘 少量即灵",
+      "slogan": "画龙点睛 提鲜回甘 少量即灵",
+      "buyers": 445,
+      "badges": ["提鲜回甘", "少量即灵"],
+      "imageUrl": "/images/products/huiwei.webp",
+      "galleryImages": [
+        "/images/products/huiwei.webp",
+        "/images/products/scene/huiwei_scene.webp",
+        "/images/products/detail/huiwei_detail.webp"
+      ],
+      "spec": "50g*1袋", "stock": 999
+    },
+    "xiaolongxia": {
+      "id": "xiaolongxia", "catId": "xiaolongxia",
+      "title": "(试味)小龙虾调料 500g*1袋", "price": "32.9", "origPrice": "42.0",
+      "name": "(试味)小龙虾调料 500g*1袋",
+      "desc": "麻辣鲜香 十三香浓 虾肉入味",
+      "slogan": "麻辣鲜香 十三香浓 虾肉入味",
+      "buyers": 203,
+      "badges": ["麻辣鲜香", "十三香浓", "虾肉入味"],
+      "imageUrl": "/images/products/xiaolongxia.webp",
+      "galleryImages": [
+        "/images/products/xiaolongxia.webp",
+        "/images/products/scene/xiaolongxia_scene.webp",
+        "/images/products/detail/xiaolongxia_detail.webp"
+      ],
+      "spec": "500g*1袋", "stock": 999
+    }
+  }
+}
